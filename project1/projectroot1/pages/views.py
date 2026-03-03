@@ -3,17 +3,24 @@ from django.shortcuts import render
 # Create your views here.
 # from django.http import HttpResponse
 from . models import Page
+from datetime import date
 
 def index(request, pagename=''):
     pagename = '/' + pagename
     pg = Page.objects.get(permalink=pagename)
+    t = date.today()
+    month = t.strftime('%b')
+    year = t.year
     context = {
 	    'title': pg.title,
-	    'content': pg.bodytext
+	    'content': pg.bodytext,
+        'last_updated': pg.update_date,
+		'page_list': Page.objects.all(),
+        'time_of_year': f"It's {month} {year}",
     }
-    return render(request, 'base.html', context)
+    return render(request, 'pages/page.html', context)
 
-def about(request):
+#def about(request):
     pg = Page.objects.get(permalink='/about')
     context = {
         'title': pg.title,
