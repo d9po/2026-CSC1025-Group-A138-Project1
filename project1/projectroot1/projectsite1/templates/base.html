@@ -22,7 +22,7 @@
         {% endblock sidenav %}
     </ul>
 </nav>
-<div class="{% if title == 'Home' %}home-page{% elif title == 'References' %}references-page{% else %}default-page{% endif %}"> 	
+<div class="home-page"> 	
 	
 	    {% if title == 'Home' %}
 		<header id="header">
@@ -31,7 +31,7 @@
 		</header>
 		{% endif%}
 	</div>
-<div class="{% if title == 'Home' %}home-page{% elif title == 'References' %}references-page{% else %}default-page{% endif %}">
+<div class="home-page">
     
 
 <section id="main">
@@ -41,8 +41,8 @@
 
 		
               {% autoescape off %}
-		      <p>{{ content }}</p>
-              {% endautoescape %}
+				{{ content }}
+	`		{% endautoescape %}
 		    {% endblock main_content %}
 		</section>
 </div>
