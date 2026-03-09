@@ -5,6 +5,8 @@
 	width: auto;
 	height: auto;
 	background-color: #FFFFFF;
+	margin: 0;
+    padding: 0;
 }
 #wrapper {
 	margin-top: 0px;
@@ -19,6 +21,8 @@ body {
 	font-size: 0.9em;
 	text-align: justify;
 	color: #474747;
+    margin: 0;
+    padding: 0;
 }
 #footer {
 	text-align: center;
@@ -75,4 +79,16 @@ body {
 
 .default-page {
     background-color: white;
+}
+
+#topbanner {
+    width: 100%;
+	margin: 0;
+    padding: 0;
+}
+
+#topbanner img {
+    width: 100%;
+    height: 180px;
+    display: block;
 }
