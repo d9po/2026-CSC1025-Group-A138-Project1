@@ -12,14 +12,7 @@
 		<link href="{% static 'favicon.ico' %}" rel="icon" type="image/x-icon">
 	</head>
 	<body>
-	{%  if  title == "Home" %} 	
-	<div id="wrapper">
-	 
-		<header id="header">
-			<div id="logo"><img src="{% static 'logo.png' %}" alt=""/></div>
-			<div id="topbanner"><img src="{% static 'banner.png' %}" width="798" height="114" alt=""/></div>
-		</header>
-	{% endif %}	
+	
 <nav id="nav">
     <ul>
         {% block sidenav %}
@@ -29,14 +22,30 @@
         {% endblock sidenav %}
     </ul>
 </nav>
-		<section id="main">
-			{% block main_content %}
-		      <h1>{{ title }}</h1>
+<div class="{% if title == 'Home' %}home-page{% elif title == 'References' %}references-page{% else %}default-page{% endif %}"> 	
+	
+	    {% if title == 'Home' %}
+		<header id="header">
+			<div id="logo"><img src="{% static 'logo.png' %}" alt=""/></div>
+			<div id="topbanner"><img src="{% static 'banner.png' %}" width="798" height="114" alt=""/></div>
+		</header>
+		{% endif%}
+	</div>
+<div class="{% if title == 'Home' %}home-page{% elif title == 'References' %}references-page{% else %}default-page{% endif %}">
+    
+
+<section id="main">
+{% block main_content %}
+
+
+
+		 <h1>{{ title }}</h1>
               {% autoescape off %}
 		      <p>{{ content }}</p>
               {% endautoescape %}
 		    {% endblock main_content %}
 		</section>
+</div>
 		<footer id="footer">Copyright &copy; &nbsp;&nbsp;&nbsp; {{ time_of_year }} &nbsp;&nbsp;&nbsp; Group A138</footer>
 	</div>
 	</body>
