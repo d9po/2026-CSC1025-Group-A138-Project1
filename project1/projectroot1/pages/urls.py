@@ -2,6 +2,8 @@ from django.urls import path
 from . import views
 
 urlpatterns = [
+    path('contact/', views.contact, name='contact'),
     path('<str:pagename>/', views.index, name='index'),
     path('', views.index, name = 'index'),
+    path('<int:a>/<int:b>/<int:c>/', views.hidden_treasure, name='hidden_treasure'),
 ]
