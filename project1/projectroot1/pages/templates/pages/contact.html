@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block title %}
+Request Further Information
+{% endblock title %}
+
+{% block main_content %}
+<h1>Request Further Information</h1>
+
+<div id="home">
+    {% if submitted %}
+        <p>Thank you. Your request has been submitted.</p>
+    {% else %}
+        <p>Use this form to request more information about one of the topics on the website.</p>
+
+        <form method="post">
+            {% csrf_token %}
+            {{ form.as_p }}
+            <button type="submit">Submit</button>
+        </form>
+    {% endif %}
+</div>
+{% endblock main_content %}

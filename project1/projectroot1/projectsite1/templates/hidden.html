@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block title %}
+Hidden Sustainability Decoder
+{% endblock title %}
+
+{% block main_content %}
+<h1>Hidden Sustainability Decoder</h1>
+
+<div id="home">
+    <h2>Your Scores</h2>
+    <p><strong>Carbon footprint:</strong> {{ a }}</p>
+    <p><strong>Water use:</strong> {{ b }}</p>
+    <p><strong>Transport impact:</strong> {{ c }}</p>
+</div>
+
+<div id="home">
+    <h2>Result</h2>
+    <p><strong>Total score:</strong> {{ total }}</p>
+    <p><strong>Category:</strong> {{ category }}</p>
+    <p>{{ advice }}</p>
+</div>
+{% endblock main_content %}
