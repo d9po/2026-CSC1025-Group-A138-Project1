@@ -41,10 +41,16 @@ http://localhost:8000/admin
 
 Login credentials:
 
+
+### Username: 
 ```
-Username: student
-Password: computing
+student
 ```
+### Password: 
+```
+computing
+```
+
 
 ---
 
