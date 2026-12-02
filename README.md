@@ -1,5 +1,4 @@
-# Sustainable Food Finder  
-**Group ID:** A138  
+# Sustainable Food Finder   
 
 Sustainable Food Finder is an educational website designed to help users make more environmentally responsible food choices.  
 The site explores topics such as **food sustainability ratings, seasonal foods, and food supply chains**, providing research-based information in a clear and accessible format.
@@ -7,13 +6,6 @@ The site explores topics such as **food sustainability ratings, seasonal foods, 
 The goal of the project is to help users better understand how food production affects the environment and encourage more sustainable consumption habits.
 
 ---
-
-# Group Members
-
-- **Nelson Idowu** – Scribe / Sceptic  
-- **David Shoboyejo Alakija** – Chair / Reviewer  
-- **Dolapo Lameed** – Reader  
-- **Kevin Dwomor** – Timekeeper / Energiser  
 
 ---
 
